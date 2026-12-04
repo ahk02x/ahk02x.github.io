@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-03 00:00",
- "total_tokens": 1664411528,
+ "updated": "2026-12-04 00:00",
+ "total_tokens": 1688390962,
  "by_kind": {
-  "input_tokens": 1657950639,
-  "cached_input_tokens": 1621831424,
-  "output_tokens": 6460889,
-  "reasoning_output_tokens": 3050781,
-  "total_tokens": 1664411528
+  "input_tokens": 1681759565,
+  "cached_input_tokens": 1644345216,
+  "output_tokens": 6631397,
+  "reasoning_output_tokens": 3127930,
+  "total_tokens": 1688390962
  },
- "sessions": 373,
+ "sessions": 383,
  "first": "2026-10-31",
- "last": "2026-12-02",
+ "last": "2026-12-03",
  "by_day": {
   "2026-10-31": 28751,
   "2026-11-01": 11275163,
@@ -42,12 +42,13 @@
   "2026-11-29": 4080915,
   "2026-11-30": 179201828,
   "2026-12-01": 6511993,
-  "2026-12-02": 7152195
+  "2026-12-02": 7152195,
+  "2026-12-03": 23979434
  },
  "top_projects": [
   {
    "project": "iot",
-   "tokens": 780838345
+   "tokens": 795329660
   },
   {
    "project": "sq-garage",
@@ -75,7 +76,7 @@
   },
   {
    "project": "Sq",
-   "tokens": 3814477
+   "tokens": 4018200
   },
   {
    "project": "workout",
