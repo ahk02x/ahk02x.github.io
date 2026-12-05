@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-04 00:00",
- "total_tokens": 1688390962,
+ "updated": "2026-12-05 00:00",
+ "total_tokens": 1380502537,
  "by_kind": {
-  "input_tokens": 1681759565,
-  "cached_input_tokens": 1644345216,
-  "output_tokens": 6631397,
-  "reasoning_output_tokens": 3127930,
-  "total_tokens": 1688390962
+  "input_tokens": 1374472732,
+  "cached_input_tokens": 1335242624,
+  "output_tokens": 6029805,
+  "reasoning_output_tokens": 2624381,
+  "total_tokens": 1380502537
  },
- "sessions": 383,
+ "sessions": 303,
  "first": "2026-10-31",
- "last": "2026-12-03",
+ "last": "2026-12-05",
  "by_day": {
   "2026-10-31": 28751,
   "2026-11-01": 11275163,
@@ -34,53 +34,52 @@
   "2026-11-21": 14903412,
   "2026-11-22": 28739,
   "2026-11-23": 31024060,
-  "2026-11-24": 763702972,
-  "2026-11-25": 232526342,
-  "2026-11-26": 64687540,
-  "2026-11-27": 86749123,
+  "2026-11-24": 20730777,
   "2026-11-28": 122649530,
   "2026-11-29": 4080915,
-  "2026-11-30": 179201828,
+  "2026-11-30": 65129069,
   "2026-12-01": 6511993,
   "2026-12-02": 7152195,
-  "2026-12-03": 23979434
+  "2026-12-03": 23979434,
+  "2026-12-04": 917217633,
+  "2026-12-05": 15901901
  },
  "top_projects": [
   {
    "project": "iot",
-   "tokens": 795329660
+   "tokens": 911353893
   },
   {
-   "project": "sq-garage",
-   "tokens": 27871227
+   "project": "Sq",
+   "tokens": 40120714
   },
   {
    "project": "ahkira",
    "tokens": 12755383
   },
   {
-   "project": "alertboard",
-   "tokens": 12031920
-  },
-  {
    "project": "ahk02x-site",
    "tokens": 11730203
   },
   {
+   "project": "alertboard",
+   "tokens": 11190882
+  },
+  {
    "project": "fleet-patch",
-   "tokens": 11225457
+   "tokens": 11039359
+  },
+  {
+   "project": "sq-garage",
+   "tokens": 10999921
   },
   {
    "project": "llmbench",
    "tokens": 4867674
   },
   {
-   "project": "Sq",
-   "tokens": 4018200
-  },
-  {
    "project": "workout",
-   "tokens": 3357251
+   "tokens": 3295570
   },
   {
    "project": "ahkira-bot",
@@ -89,10 +88,6 @@
   {
    "project": "certguard",
    "tokens": 181668
-  },
-  {
-   "project": "macwatch",
-   "tokens": 61680
   }
  ]
 }
