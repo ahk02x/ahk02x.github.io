@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-05 00:00",
- "total_tokens": 1380502537,
+ "updated": "2026-12-06 00:01",
+ "total_tokens": 2002487263,
  "by_kind": {
-  "input_tokens": 1374472732,
-  "cached_input_tokens": 1335242624,
-  "output_tokens": 6029805,
-  "reasoning_output_tokens": 2624381,
-  "total_tokens": 1380502537
+  "input_tokens": 1994722767,
+  "cached_input_tokens": 1945215872,
+  "output_tokens": 7764496,
+  "reasoning_output_tokens": 3237015,
+  "total_tokens": 2002487263
  },
- "sessions": 303,
+ "sessions": 394,
  "first": "2026-10-31",
  "last": "2026-12-05",
  "by_day": {
@@ -41,13 +41,13 @@
   "2026-12-01": 6511993,
   "2026-12-02": 7152195,
   "2026-12-03": 23979434,
-  "2026-12-04": 917217633,
-  "2026-12-05": 15901901
+  "2026-12-04": 780042859,
+  "2026-12-05": 775061401
  },
  "top_projects": [
   {
    "project": "iot",
-   "tokens": 911353893
+   "tokens": 1489440129
   },
   {
    "project": "Sq",
