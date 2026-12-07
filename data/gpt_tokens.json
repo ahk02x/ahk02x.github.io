@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-06 00:01",
- "total_tokens": 2002487263,
+ "updated": "2026-12-07 00:01",
+ "total_tokens": 3128557460,
  "by_kind": {
-  "input_tokens": 1994722767,
-  "cached_input_tokens": 1945215872,
-  "output_tokens": 7764496,
-  "reasoning_output_tokens": 3237015,
-  "total_tokens": 2002487263
+  "input_tokens": 3117942996,
+  "cached_input_tokens": 3049308544,
+  "output_tokens": 10614464,
+  "reasoning_output_tokens": 4307172,
+  "total_tokens": 3128557460
  },
- "sessions": 394,
+ "sessions": 454,
  "first": "2026-10-31",
- "last": "2026-12-05",
+ "last": "2026-12-07",
  "by_day": {
   "2026-10-31": 28751,
   "2026-11-01": 11275163,
@@ -42,16 +42,18 @@
   "2026-12-02": 7152195,
   "2026-12-03": 23979434,
   "2026-12-04": 780042859,
-  "2026-12-05": 775061401
+  "2026-12-05": 705936878,
+  "2026-12-06": 557241748,
+  "2026-12-07": 637952972
  },
  "top_projects": [
   {
    "project": "iot",
-   "tokens": 1489440129
+   "tokens": 2366962166
   },
   {
    "project": "Sq",
-   "tokens": 40120714
+   "tokens": 126438474
   },
   {
    "project": "ahkira",
