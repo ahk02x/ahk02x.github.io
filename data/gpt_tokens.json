@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-12 00:00",
- "total_tokens": 3711390296,
+ "updated": "2026-12-13 00:01",
+ "total_tokens": 2409971247,
  "by_kind": {
-  "input_tokens": 3699282655,
-  "cached_input_tokens": 3621487616,
-  "output_tokens": 12107641,
-  "reasoning_output_tokens": 4803360,
-  "total_tokens": 3711390296
+  "input_tokens": 2401735777,
+  "cached_input_tokens": 2347928576,
+  "output_tokens": 8235470,
+  "reasoning_output_tokens": 3150559,
+  "total_tokens": 2409971247
  },
- "sessions": 508,
+ "sessions": 401,
  "first": "2026-10-31",
  "last": "2026-12-12",
  "by_day": {
@@ -40,31 +40,30 @@
   "2026-12-01": 6511993,
   "2026-12-02": 7152195,
   "2026-12-03": 22349652,
-  "2026-12-04": 780042859,
-  "2026-12-05": 705936878,
+  "2026-12-05": 12512712,
   "2026-12-06": 529153270,
   "2026-12-07": 967953077,
   "2026-12-08": 415833895,
   "2026-12-09": 981294,
-  "2026-12-11": 49719508,
-  "2026-12-12": 5130232
+  "2026-12-11": 37623256,
+  "2026-12-12": 189274460
  },
  "top_projects": [
   {
    "project": "iot",
-   "tokens": 2769452685
+   "tokens": 1480554637
   },
   {
    "project": "Sq",
-   "tokens": 196011102
+   "tokens": 161626683
+  },
+  {
+   "project": "ahk02x-site",
+   "tokens": 13583728
   },
   {
    "project": "ahkira",
    "tokens": 12755383
-  },
-  {
-   "project": "ahk02x-site",
-   "tokens": 11730203
   },
   {
    "project": "sq-garage",
@@ -80,7 +79,7 @@
   },
   {
    "project": "certguard",
-   "tokens": 181668
+   "tokens": 2035193
   }
  ]
 }
