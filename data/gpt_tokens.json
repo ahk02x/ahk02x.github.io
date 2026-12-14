@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-13 00:01",
- "total_tokens": 2409971247,
+ "updated": "2026-12-14 00:01",
+ "total_tokens": 3566530076,
  "by_kind": {
-  "input_tokens": 2401735777,
-  "cached_input_tokens": 2347928576,
-  "output_tokens": 8235470,
-  "reasoning_output_tokens": 3150559,
-  "total_tokens": 2409971247
+  "input_tokens": 3555084276,
+  "cached_input_tokens": 3481482240,
+  "output_tokens": 11445800,
+  "reasoning_output_tokens": 4315610,
+  "total_tokens": 3566530076
  },
- "sessions": 401,
+ "sessions": 506,
  "first": "2026-10-31",
- "last": "2026-12-12",
+ "last": "2026-12-13",
  "by_day": {
   "2026-10-31": 28751,
   "2026-11-01": 11275163,
@@ -46,20 +46,25 @@
   "2026-12-08": 415833895,
   "2026-12-09": 981294,
   "2026-12-11": 37623256,
-  "2026-12-12": 189274460
+  "2026-12-12": 176313203,
+  "2026-12-13": 1169520086
  },
  "top_projects": [
   {
    "project": "iot",
-   "tokens": 1480554637
+   "tokens": 2113091230
   },
   {
    "project": "Sq",
-   "tokens": 161626683
+   "tokens": 172684906
+  },
+  {
+   "project": "netdash",
+   "tokens": 37360754
   },
   {
    "project": "ahk02x-site",
-   "tokens": 13583728
+   "tokens": 17760229
   },
   {
    "project": "ahkira",
@@ -72,6 +77,14 @@
   {
    "project": "llmbench",
    "tokens": 4867674
+  },
+  {
+   "project": "fleet-patch",
+   "tokens": 4176500
+  },
+  {
+   "project": "alertboard",
+   "tokens": 4176500
   },
   {
    "project": "ahkira-bot",
