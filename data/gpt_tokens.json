@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-14 00:01",
- "total_tokens": 3566530076,
+ "updated": "2026-12-15 00:01",
+ "total_tokens": 3655115121,
  "by_kind": {
-  "input_tokens": 3555084276,
-  "cached_input_tokens": 3481482240,
-  "output_tokens": 11445800,
-  "reasoning_output_tokens": 4315610,
-  "total_tokens": 3566530076
+  "input_tokens": 3643284431,
+  "cached_input_tokens": 3565596833,
+  "output_tokens": 11830690,
+  "reasoning_output_tokens": 4466383,
+  "total_tokens": 3655115121
  },
- "sessions": 506,
+ "sessions": 547,
  "first": "2026-10-31",
- "last": "2026-12-13",
+ "last": "2026-12-15",
  "by_day": {
   "2026-10-31": 28751,
   "2026-11-01": 11275163,
@@ -47,12 +47,14 @@
   "2026-12-09": 981294,
   "2026-12-11": 37623256,
   "2026-12-12": 176313203,
-  "2026-12-13": 1169520086
+  "2026-12-13": 1166737286,
+  "2026-12-14": 84392768,
+  "2026-12-15": 6975077
  },
  "top_projects": [
   {
    "project": "iot",
-   "tokens": 2113091230
+   "tokens": 2193921715
   },
   {
    "project": "Sq",
@@ -93,6 +95,10 @@
   {
    "project": "certguard",
    "tokens": 2035193
+  },
+  {
+   "project": "workout",
+   "tokens": 1758348
   }
  ]
 }
