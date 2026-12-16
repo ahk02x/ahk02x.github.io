@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-15 00:01",
- "total_tokens": 3655115121,
+ "updated": "2026-12-16 00:01",
+ "total_tokens": 3740253656,
  "by_kind": {
-  "input_tokens": 3643284431,
-  "cached_input_tokens": 3565596833,
-  "output_tokens": 11830690,
-  "reasoning_output_tokens": 4466383,
-  "total_tokens": 3655115121
+  "input_tokens": 3728091090,
+  "cached_input_tokens": 3648027269,
+  "output_tokens": 12162566,
+  "reasoning_output_tokens": 4571069,
+  "total_tokens": 3740253656
  },
- "sessions": 547,
+ "sessions": 557,
  "first": "2026-10-31",
  "last": "2026-12-15",
  "by_day": {
@@ -49,12 +49,12 @@
   "2026-12-12": 176313203,
   "2026-12-13": 1166737286,
   "2026-12-14": 84392768,
-  "2026-12-15": 6975077
+  "2026-12-15": 92113612
  },
  "top_projects": [
   {
    "project": "iot",
-   "tokens": 2193921715
+   "tokens": 2261932292
   },
   {
    "project": "Sq",
@@ -69,23 +69,27 @@
    "tokens": 17760229
   },
   {
-   "project": "ahkira",
-   "tokens": 12755383
+   "project": "sq-garage",
+   "tokens": 15856763
   },
   {
-   "project": "sq-garage",
-   "tokens": 7704351
+   "project": "ahkira",
+   "tokens": 12755383
   },
   {
    "project": "llmbench",
    "tokens": 4867674
   },
   {
-   "project": "fleet-patch",
-   "tokens": 4176500
+   "project": "workout",
+   "tokens": 4695412
   },
   {
    "project": "alertboard",
+   "tokens": 4176500
+  },
+  {
+   "project": "fleet-patch",
    "tokens": 4176500
   },
   {
@@ -95,10 +99,6 @@
   {
    "project": "certguard",
    "tokens": 2035193
-  },
-  {
-   "project": "workout",
-   "tokens": 1758348
   }
  ]
 }
