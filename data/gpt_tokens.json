@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-17 00:00",
- "total_tokens": 4938959133,
+ "updated": "2026-12-18 00:01",
+ "total_tokens": 5718117143,
  "by_kind": {
-  "input_tokens": 4924048572,
-  "cached_input_tokens": 4826993479,
-  "output_tokens": 14910561,
-  "reasoning_output_tokens": 5257790,
-  "total_tokens": 4938959133
+  "input_tokens": 5701685059,
+  "cached_input_tokens": 5590871074,
+  "output_tokens": 16432084,
+  "reasoning_output_tokens": 5636999,
+  "total_tokens": 5718117143
  },
- "sessions": 625,
+ "sessions": 674,
  "first": "2026-10-31",
- "last": "2026-12-17",
+ "last": "2026-12-18",
  "by_day": {
   "2026-10-31": 28751,
   "2026-11-01": 11275163,
@@ -50,17 +50,18 @@
   "2026-12-13": 1166737286,
   "2026-12-14": 84392768,
   "2026-12-15": 92113612,
-  "2026-12-16": 803319316,
-  "2026-12-17": 395386161
+  "2026-12-16": 639417923,
+  "2026-12-17": 1337062796,
+  "2026-12-18": 1382768
  },
  "top_projects": [
   {
    "project": "iot",
-   "tokens": 2343059240
+   "tokens": 2374895364
   },
   {
    "project": "Sq",
-   "tokens": 179112914
+   "tokens": 187109046
   },
   {
    "project": "netdash",
@@ -79,24 +80,28 @@
    "tokens": 12755383
   },
   {
-   "project": "llmbench",
-   "tokens": 4867674
+   "project": "ahkira-bot",
+   "tokens": 11389259
+  },
+  {
+   "project": "Crucix",
+   "tokens": 8557968
   },
   {
    "project": "workout",
-   "tokens": 4695412
+   "tokens": 5983724
   },
   {
-   "project": "alertboard",
-   "tokens": 4176500
+   "project": "llmbench",
+   "tokens": 4867674
   },
   {
    "project": "fleet-patch",
    "tokens": 4176500
   },
   {
-   "project": "ahkira-bot",
-   "tokens": 2831291
+   "project": "alertboard",
+   "tokens": 4176500
   },
   {
    "project": "certguard",
