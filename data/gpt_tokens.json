@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 00:01",
+ "updated": "2026-12-19 00:01",
  "total_tokens": 5718117143,
  "by_kind": {
   "input_tokens": 5701685059,
@@ -96,11 +96,11 @@
    "tokens": 4867674
   },
   {
-   "project": "fleet-patch",
+   "project": "alertboard",
    "tokens": 4176500
   },
   {
-   "project": "alertboard",
+   "project": "fleet-patch",
    "tokens": 4176500
   },
   {
