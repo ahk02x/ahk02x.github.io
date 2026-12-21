@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-20 00:01",
- "total_tokens": 5744352576,
+ "updated": "2026-12-21 00:01",
+ "total_tokens": 5744385705,
  "by_kind": {
-  "input_tokens": 5727801921,
-  "cached_input_tokens": 5616416564,
-  "output_tokens": 16550655,
-  "reasoning_output_tokens": 5654361,
-  "total_tokens": 5744352576
+  "input_tokens": 5727834759,
+  "cached_input_tokens": 5616443849,
+  "output_tokens": 16550946,
+  "reasoning_output_tokens": 5654581,
+  "total_tokens": 5744385705
  },
- "sessions": 678,
+ "sessions": 679,
  "first": "2026-10-31",
- "last": "2026-12-19",
+ "last": "2026-12-20",
  "by_day": {
   "2026-10-31": 28751,
   "2026-11-01": 11275163,
@@ -53,7 +53,8 @@
   "2026-12-16": 639417923,
   "2026-12-17": 1337062796,
   "2026-12-18": 1382768,
-  "2026-12-19": 26235433
+  "2026-12-19": 26235433,
+  "2026-12-20": 33129
  },
  "top_projects": [
   {
@@ -97,11 +98,11 @@
    "tokens": 4867674
   },
   {
-   "project": "alertboard",
+   "project": "fleet-patch",
    "tokens": 4176500
   },
   {
-   "project": "fleet-patch",
+   "project": "alertboard",
    "tokens": 4176500
   },
   {
