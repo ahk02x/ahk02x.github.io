@@ -1,11 +1,31 @@
 {
  "status": "WATCH",
  "window": [
-  "Nov 20",
-  "Nov 27"
+  "Dec 18",
+  "Dec 25"
  ],
- "generated": "2026-11-27",
+ "generated": "2026-12-25",
  "findings": [
+  {
+   "sev": "WATCH",
+   "text": "weakest start 9.60 V \u2014 borderline (healthy above 10, weak below 9.6)",
+   "action": null
+  },
+  {
+   "sev": "WATCH",
+   "text": "misfires at 1.27\u00d7 the last month's rate",
+   "action": "if next Sunday is still high: OBDeleven smoothness read, then the cylinder-3 coil"
+  },
+  {
+   "sev": "WATCH",
+   "text": "53% of your boost was on cold oil",
+   "action": "oil takes ~16 min to warm up \u2014 go easy until then"
+  },
+  {
+   "sev": "OK",
+   "text": "10 of 14 trips never got the oil warm",
+   "action": "give it one 20+ min drive a week so the oil burns off the fuel and water from short hops"
+  },
   {
    "sev": "WATCH",
    "text": "idle is rougher than normal (fits the misfires)",
