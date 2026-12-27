@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-26 00:02",
- "total_tokens": 825241892,
+ "updated": "2026-12-27 00:03",
+ "total_tokens": 1072812184,
  "by_kind": {
-  "input_tokens": 820391942,
-  "cached_input_tokens": 787120826,
-  "output_tokens": 4849950,
-  "reasoning_output_tokens": 1723953,
-  "total_tokens": 825241892
+  "input_tokens": 1067035344,
+  "cached_input_tokens": 1030408111,
+  "output_tokens": 5776840,
+  "reasoning_output_tokens": 2036766,
+  "total_tokens": 1072812184
  },
- "sessions": 453,
+ "sessions": 483,
  "first": "2026-10-31",
- "last": "2026-12-25",
+ "last": "2026-12-26",
  "by_day": {
   "2026-10-31": 28751,
   "2026-11-01": 11275163,
@@ -54,12 +54,13 @@
   "2026-12-22": 26711107,
   "2026-12-23": 14059796,
   "2026-12-24": 154797134,
-  "2026-12-25": 256782296
+  "2026-12-25": 256782296,
+  "2026-12-26": 247570292
  },
  "top_projects": [
   {
    "project": "iot",
-   "tokens": 72401966
+   "tokens": 72661646
   },
   {
    "project": "ahk02x-site",
