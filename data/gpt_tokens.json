@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-27 00:03",
- "total_tokens": 1072812184,
+ "updated": "2026-12-28 03:06",
+ "total_tokens": 1113405451,
  "by_kind": {
-  "input_tokens": 1067035344,
-  "cached_input_tokens": 1030408111,
-  "output_tokens": 5776840,
-  "reasoning_output_tokens": 2036766,
-  "total_tokens": 1072812184
+  "input_tokens": 1107387046,
+  "cached_input_tokens": 1069348232,
+  "output_tokens": 6018405,
+  "reasoning_output_tokens": 2065445,
+  "total_tokens": 1113405451
  },
- "sessions": 483,
+ "sessions": 504,
  "first": "2026-10-31",
- "last": "2026-12-26",
+ "last": "2026-12-27",
  "by_day": {
   "2026-10-31": 28751,
   "2026-11-01": 11275163,
@@ -55,7 +55,8 @@
   "2026-12-23": 14059796,
   "2026-12-24": 154797134,
   "2026-12-25": 256782296,
-  "2026-12-26": 247570292
+  "2026-12-26": 247570292,
+  "2026-12-27": 40593267
  },
  "top_projects": [
   {
