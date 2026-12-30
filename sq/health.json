@@ -1,10 +1,10 @@
 {
  "status": "WATCH",
  "window": [
-  "Dec 22",
-  "Dec 29"
+  "Dec 23",
+  "Dec 30"
  ],
- "generated": "2026-12-29",
+ "generated": "2026-12-30",
  "findings": [
   {
    "sev": "WATCH",
