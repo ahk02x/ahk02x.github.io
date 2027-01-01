@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
 """Count Claude Code tokens across every transcript on this Mac (the hourly archive + the live store) -> data/tokens.json.
-Dedupes by assistant message id (streaming writes one line per content block with the same usage).
+Dedupes by assistant message id: streaming writes one line per content block, each with a copy of the usage, and
+only the last of them carries the final output count, so a message counts the highest value seen for each kind.
 Attributes a session's tokens to the ~/Projects/<name> dirs it touched, split evenly."""
 import json, glob, os, re, collections, sys, datetime
 from zoneinfo import ZoneInfo
 from public_data import PUBLIC_PROJECTS, public_tokens
 roots = [os.path.expanduser('~/claude-archive/raw'), os.path.expanduser('~/.claude/projects')]  # archive first (July 2026 on), then live
 files = [f for r in roots for f in glob.glob(r + '/**/*.jsonl', recursive=True) if '/tool-results/' not in f]
-tot = collections.Counter(); seen = set(); msgs = 0; first = last = None
+tot = collections.Counter(); seen = {}; msgs = 0; first = last = None  # seen: message id -> what is counted so far, per kind
 per_proj = collections.Counter(); sess_count = 0; per_month = collections.Counter(); per_day = collections.Counter()
 per_proj_month = collections.defaultdict(collections.Counter)  # project -> month, same even split as per_proj
 TZ = ZoneInfo('America/Toronto'); GAP = 30 * 60; longest = 0  # a 'task' = a stretch of one session with no gap over 30 min
@@ -29,12 +30,15 @@ for f in files:
                 ts = o.get('timestamp')
                 if ts: first = ts if first is None or ts < first else first; last = ts if last is None or ts > last else last
                 mid = m.get('id') or o.get('uuid')
-                if mid in seen: continue
-                seen.add(mid); msgs += 1; any_usage = True
                 lt = local(ts) if ts else None
-                if lt: stamps.append(lt.timestamp())
+                had = seen.get(mid)
+                if had is None:
+                    had = seen[mid] = dict.fromkeys(KEYS, 0); msgs += 1; any_usage = True
+                    if lt: stamps.append(lt.timestamp())
                 for k in KEYS:
-                    v = u.get(k) or 0; tot[k] += v; sess_tok += v
+                    v = (u.get(k) or 0) - had[k]  # a later line of the same message adds only what it raises
+                    if v <= 0: continue
+                    had[k] += v; tot[k] += v; sess_tok += v
                     if lt: per_month[lt.strftime('%Y-%m')] += v; per_day[lt.strftime('%Y-%m-%d')] += v; sess_month[lt.strftime('%Y-%m')] += v
     except Exception as e:
         print('skip', f, e, file=sys.stderr); continue
@@ -47,7 +51,7 @@ for f in files:
         per_proj[p] += sess_tok / len(projs)
         for m, v in sess_month.items(): per_proj_month[p][m] += v / len(projs)
 total = sum(tot.values())
-out = {'total_tokens': total, 'by_kind': dict(tot), 'assistant_messages': msgs, 'sessions': sess_count,
+out = {'total_tokens': total, 'by_kind': {k: tot[k] for k in KEYS}, 'assistant_messages': msgs, 'sessions': sess_count,
        'first': first[:7] if first else None, 'last': last[:7] if last else None, 'files': len(files),
        'top_projects': [{'project': p, 'tokens': int(t)} for p, t in per_proj.most_common() if p in PUBLIC_PROJECTS],
        'by_month': [{'month': m, 'tokens': int(v)} for m, v in sorted(per_month.items())],
