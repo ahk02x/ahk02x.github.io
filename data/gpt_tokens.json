@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-31 00:01",
- "total_tokens": 2072546980,
+ "updated": "2027-01-01 00:01",
+ "total_tokens": 2349304309,
  "by_kind": {
-  "input_tokens": 2063487199,
-  "cached_input_tokens": 2005328617,
-  "output_tokens": 9059781,
-  "reasoning_output_tokens": 3239988,
-  "total_tokens": 2072546980
+  "input_tokens": 2339583531,
+  "cached_input_tokens": 2275503241,
+  "output_tokens": 9720778,
+  "reasoning_output_tokens": 3438419,
+  "total_tokens": 2349304309
  },
- "sessions": 599,
+ "sessions": 647,
  "first": "2026-10-31",
- "last": "2026-12-31",
+ "last": "2027-01-01",
  "by_day": {
   "2026-10-31": 28751,
   "2026-11-01": 11275163,
@@ -58,32 +58,33 @@
   "2026-12-28": 90503644,
   "2026-12-29": 276695262,
   "2026-12-30": 599234943,
-  "2026-12-31": 153574844
+  "2026-12-31": 185619424,
+  "2027-01-01": 244712749
  },
  "top_projects": [
   {
-   "project": "iot",
-   "tokens": 79302461
+   "project": "sq-garage",
+   "tokens": 98602274
   },
   {
-   "project": "sq-garage",
-   "tokens": 51552344
+   "project": "iot",
+   "tokens": 81725081
   },
   {
    "project": "ahk02x-site",
-   "tokens": 24350522
+   "tokens": 27072163
   },
   {
    "project": "ahkira",
-   "tokens": 20995753
+   "tokens": 23418373
   },
   {
    "project": "Sq",
-   "tokens": 14172865
+   "tokens": 18221371
   },
   {
    "project": "alertboard",
-   "tokens": 6716017
+   "tokens": 9138637
   },
   {
    "project": "workout",
