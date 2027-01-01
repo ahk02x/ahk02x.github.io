@@ -71,6 +71,7 @@ def chrome(title, desc, path, body, nav_key, extra_head=''):
 <link rel="preload" href="/assets/fonts/geist-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
 <script src="/assets/site.js" defer></script>
+<script src="/assets/flow-bg.js" defer></script>
 <meta name="theme-color" content="#d4d5d1">
 <meta property="og:title" content="{html.escape(title)}">
 <meta property="og:description" content="{html.escape(desc)}">

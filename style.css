@@ -52,6 +52,13 @@ b, strong { font-weight: 600; }
 .muted { color: var(--quiet); }
 .eyebrow { display: block; margin: 0 0 16px; font: 500 11px/1.5 var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--quiet); }
 
+/* The moving background (assets/flow-bg.js): ASCII contour lines on one canvas pinned behind every page.
+   Full strength in the margins, eased down over the 1200px content column so text stays the loudest thing. */
+.flow-bg { position: fixed; inset: 0; z-index: -1; width: 100%; height: 100lvh; pointer-events: none; user-select: none; font-family: var(--mono);
+  -webkit-mask-image: linear-gradient(90deg, #000 0, #000 calc(50% - 720px), rgb(0 0 0 / .45) calc(50% - 560px), rgb(0 0 0 / .45) calc(50% + 560px), #000 calc(50% + 720px), #000 100%);
+  mask-image: linear-gradient(90deg, #000 0, #000 calc(50% - 720px), rgb(0 0 0 / .45) calc(50% - 560px), rgb(0 0 0 / .45) calc(50% + 560px), #000 calc(50% + 720px), #000 100%); }
+@media print { .flow-bg { display: none; } }
+
 /* Chrome. The header is the paper with one rule under it; the current page is the only filled thing in it.
    The footer is three columns of mono labels under the same rule. */
 .site-shell { max-width: 1200px; min-height: 100svh; margin: 0 auto; padding: 0 clamp(16px, 4vw, 40px); display: flex; flex-direction: column; }
